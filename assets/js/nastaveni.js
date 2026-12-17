@@ -16,6 +16,8 @@ window.VIR = {
   texty: {
     zavrit: "Close", predchozi: "Previous", dalsi: "Next",
     dny: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    mesice_zkr: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+    az: "to",
     sezona: "Season",
     sobota: "Saturday", obsazeno_zavorka: " (booked)",
     tyden_nezname: " · we'll confirm availability", tyden_obsazeno: " · booked", tyden_volno: " · available",
@@ -76,8 +78,8 @@ window.VIR = {
 
   /* Google Analytics 4: measurement ID (G-XXXXXXXXXX).
      Loads only after visitor consent on the cookie bar. Empty = off.
-     Left empty until Gábina creates a separate GA4 data stream for apartmentsvir.eu. */
-  ga4Id: "",
+     Same stream as apartmanyvir.cz (one GA4 property measures both domains). */
+  ga4Id: "G-0VEQ3HJTXF",
 
   /* Calendar and enquiry: from the current month to the end of the year below.
      Empty "do" = automatically to the end of next year. */
