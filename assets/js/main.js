@@ -35,7 +35,9 @@
   function dlouze(dt) { return T.mesice_zkr ? dt.getDate() + " " + T.mesice_zkr[dt.getMonth()] + " " + dt.getFullYear() : dt.getDate() + ". " + (dt.getMonth() + 1) + ". " + dt.getFullYear(); }
   function kc(n) {
     var m = V.mena || { locale: "cs-CZ", kod: "Kč" };
-    return n.toLocaleString(m.locale).replace(/\s/g, " ") + " " + m.kod;
+    var t = n.toLocaleString(m.locale).replace(/\s/g, " ");
+    if (m.tisice) t = t.replace(/[,.]/g, m.tisice);
+    return t + " " + m.kod;
   }
   function soboty(od, doo) {
     var x = d(od), konec = d(doo), out = [];

@@ -10,7 +10,7 @@ window.VIR = {
   },
 
   /* Currency used to display prices (see kc() in main.js). */
-  mena: { locale: "en-IE", kod: "EUR" },
+  mena: { locale: "en-IE", kod: "EUR", tisice: "\u00a0" },
 
   /* UI text used by main.js. Missing here = main.js falls back to Czech, so keep this complete. */
   texty: {
@@ -21,32 +21,32 @@ window.VIR = {
     sezona: "Season",
     sobota: "Saturday", obsazeno_zavorka: " (booked)",
     tyden_nezname: " · we'll confirm availability", tyden_obsazeno: " · booked", tyden_volno: " · available",
-    odjezd_vzdy: "Check-out is always on Saturday.",
+    odjezd_vzdy: "Departure is always on a Saturday.",
     termin_obsazeny_info: "This apartment is already booked for these dates. Please choose another date, another apartment, or a shorter stay.",
-    odjezd_v_sobotu: "Check-out on Saturday",
+    odjezd_v_sobotu: "Departure on Saturday",
     cena_orientacni: " Estimated price:",
     cena_na_dotaz: " Price for these dates on request.",
-    obsazenost_chyba_info: " We couldn't load availability right now, we'll confirm it's free.",
+    obsazenost_chyba_info: " We couldn't load availability right now. We'll confirm whether the dates are available.",
     termin_obsazeny_chyba: "The selected dates for this apartment are already booked. Please choose another date or apartment.",
     host_neurcen: "No preference, please advise",
     odesilame: "Sending your enquiry…",
-    poptavka_ok: "Thank you, your enquiry has been sent. We'll get back to you by e-mail or phone. The booking is confirmed once we reply.",
-    poptavka_chyba_html: "<strong>We couldn't send your enquiry right now.</strong> So it isn't lost, please send it with one click, your details are already filled in:",
-    odeslat_mailem: "Send by e-mail", poslat_whatsapp: "Send via WhatsApp",
-    mail_otevren: "We've opened a pre-filled e-mail for you. Just send it.",
+    poptavka_ok: "Thank you, your enquiry has been sent. We'll reply by email or phone to confirm your dates.",
+    poptavka_chyba_html: "<strong>We couldn't send your enquiry right now.</strong> So that it isn't lost, please send it with one click. Your details are already filled in:",
+    odeslat_mailem: "Send by email", poslat_whatsapp: "Send via WhatsApp",
+    mail_otevren: "We've opened a pre-filled email for you. Just send it.",
     ukazka_data: "sample data", nenacteno: "not loaded",
-    obsazenost_selhala: "We couldn't load availability right now. You can still send an enquiry for any date, we'll confirm it's free.",
+    obsazenost_selhala: "We couldn't load availability right now. You can still send an enquiry for any date, and we'll confirm whether it's available.",
     kal: {
       volno: "available", mimo: "outside the season", nezname: "couldn't load availability",
       vymena: "changeover day, booked", obsazeno: "booked",
-      prijezd: "free in the morning, booked from the afternoon (arrival)",
-      odjezd: "booked until the morning (departure), then free"
+      prijezd: "available in the morning, booked from the afternoon (arrival)",
+      odjezd: "booked until the morning (departure), then available"
     },
     mail: {
-      nadpis: "Non-binding enquiry from apartmentsvir.eu",
+      nadpis: "Enquiry from apartmentsvir.eu",
       apartman: "Apartment", prijezd: "Arrival", odjezd: "Departure", sobota_zkr: "(Saturday)",
       dospeli: "Adults", deti: "children", vek: "age", mazlicek: "Pet", ano: "yes", ne: "no",
-      odvoz: "Airport transfer", jmeno: "Name", email: "E-mail", telefon: "Phone",
+      odvoz: "Airport transfer", jmeno: "Name", email: "Email", telefon: "Phone",
       predmet: "Enquiry", predmet_od: "from"
     }
   },
